@@ -1,6 +1,13 @@
 # 💫 About Me:
-Hi, I'm Diju Padole 👋<br> <br>🎓 Computer Science graduate<br>💻 Skilled in Java, React, Node.js , Express.js, MongoDB, HTML, CSS, JavaScript<br>🌐 Experience in developing HRMS (Human Resource Management System)<br>🔧 Currently improving my skills in MERN Stack & Backend Development<br>🚀 Software Developer & Full Stack Developer<br>📈 Focused on writing clean, efficient, and maintainable code
-
+Hi, I'm Diju Padole 👋<br><br>
+🎓 Computer Science Engineering graduate<br>
+🤖 Aspiring AI/ML & Python Developer<br>
+💻 Skilled in Python, React.js, Node.js, Express.js, MongoDB, HTML, CSS, and JavaScript<br>
+🌐 Experience in developing HRMS (Human Resource Management System) using MERN Stack<br>
+🧠 Exploring Machine Learning, Generative AI, and AI-powered applications<br>
+🔧 Currently improving my skills in Python, AI/ML, Data Analytics, SQL, Excel & Power BI<br>
+🚀 Aspiring AI/ML Engineer & Full Stack Software Developer<br>
+📈 Passionate about problem-solving and writing clean, efficient, and maintainable code
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/Diju_Padole_)
